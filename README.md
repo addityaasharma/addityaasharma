@@ -15,6 +15,10 @@
 | **InsightIQ** | AI business analytics: upload CSV/Excel, get insights, anomalies and forecasts | [insightiq-f.onrender.com](https://insightiq-f.onrender.com) |
 | **SaleMitra** | E-commerce platform for Indian businesses with Razorpay checkout and an admin dashboard | [salemitra.com](https://salemitra.com) |
 
+## Open source contributions
+
+- **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** (open-source WebGL map rendering library, 12k+ ★): fixed a memory leak where terminated web workers kept their AbortController, so a removed map could not be garbage-collected. [PR #9360](https://github.com/maplibre/maplibre-gl-js/pull/9360), merged by a core maintainer.
+
 ## Tech I work with
 
 - **AI / ML:** LLM integration, prompt engineering, OpenAI API, Hugging Face, Ollama, scikit-learn, Pandas
